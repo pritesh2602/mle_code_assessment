@@ -1,0 +1,12 @@
+{
+  "cross_source_pairs": [
+    {"crm_id": "CRM-T001", "calendar_id": "CAL-T001", "match": true},
+    {"crm_id": "CRM-T002", "calendar_id": "CAL-T002", "match": true},
+    {"crm_id": "CRM-T003", "calendar_id": "CAL-T003", "match": true},
+    {"crm_id": "CRM-T001", "calendar_id": "CAL-T007", "match": false},
+    {"crm_id": "CRM-T004", "calendar_id": "CAL-T001", "match": false}
+  ],
+  "intra_source_duplicates": [
+    {"source": "calendar", "record_a": "CAL-T005", "record_b": "CAL-T006", "duplicate": true}
+  ]
+}

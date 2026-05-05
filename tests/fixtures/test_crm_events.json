@@ -1,0 +1,58 @@
+[
+  {
+    "crm_id": "CRM-T001",
+    "subject": "Q1 Portfolio Review",
+    "client_name": "David Park",
+    "client_company": "Meridian Capital",
+    "relationship_owner": "Sarah Chen",
+    "meeting_date": "2025-03-10",
+    "meeting_time": "09:00",
+    "meeting_type": "In-Person",
+    "location": "HQ Boardroom",
+    "notes": "Annual review",
+    "status": "Completed",
+    "created_at": "2025-03-01T10:00:00"
+  },
+  {
+    "crm_id": "CRM-T002",
+    "subject": "Atlas Ventures Lunch",
+    "client_name": "Lisa Tran",
+    "client_company": "Atlas Ventures",
+    "relationship_owner": "Mark Johnson",
+    "meeting_date": "03-15/2025",
+    "meeting_time": "12:00",
+    "meeting_type": "In-Person",
+    "location": "The Capital Grille",
+    "notes": "Malformed date test case",
+    "status": "Completed",
+    "created_at": "2025-03-05T10:00:00"
+  },
+  {
+    "crm_id": "CRM-T003",
+    "subject": "Internal Pipeline Review",
+    "client_name": null,
+    "client_company": null,
+    "relationship_owner": "Sarah Chen",
+    "meeting_date": "2025-03-14",
+    "meeting_time": null,
+    "meeting_type": "Internal",
+    "location": "Conference Room B",
+    "notes": "Internal only — no client",
+    "status": "Completed",
+    "created_at": "2025-03-10T08:00:00"
+  },
+  {
+    "crm_id": "CRM-T004",
+    "subject": "Crestview Due Diligence",
+    "client_name": "Patricia Langley",
+    "client_company": "Crestview Partners",
+    "relationship_owner": "Mark Johnson",
+    "meeting_date": "2025-03-13",
+    "meeting_time": "14:00",
+    "meeting_type": "In-Person",
+    "location": "Crestview HQ",
+    "notes": "Timezone test case",
+    "status": "Completed",
+    "created_at": "2025-03-06T09:00:00"
+  }
+]
